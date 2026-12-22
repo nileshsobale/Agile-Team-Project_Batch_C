@@ -3,12 +3,10 @@
 This project is developed as part of an Agile practical assignment to understand team
 collaboration and version control.
 ## Team Members
--Ashish
--dhanu
--sachin 
--ayan
--abhi
--karan
+sahil 
+raghu
+rahul
+ramesh
 ## Tools Used
 - GitHub
 - Agile Board
